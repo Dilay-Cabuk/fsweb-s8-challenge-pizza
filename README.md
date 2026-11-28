@@ -1,3 +1,169 @@
+# 🍕 Teknolojik Yemekler - Pizza Sipariş Uygulaması
+
+Workintech Full Stack Developer eğitimi kapsamında geliştirilen,
+React tabanlı, responsive bir pizza sipariş uygulamasıdır.
+
+Kullanıcılar ana sayfadan sipariş ekranına geçebilir, pizzalarını
+kişiselleştirebilir, toplam fiyatı anlık olarak görüntüleyebilir
+ve API üzerinden sipariş oluşturabilir.
+
+## 🚀 Kullanılan Teknolojiler
+
+- React 18
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Router DOM v5
+- Axios
+- Vite
+- Cypress
+- Git & GitHub
+- Reqres API
+
+## 📱 Proje Özellikleri
+
+- Mobile-first responsive tasarım
+- Figma tasarımına uygun kullanıcı arayüzü
+- Home, Order ve Success sayfaları
+- Component-based architecture
+- React Router ile sayfalar arası navigasyon
+- useState ile state management
+- Controlled form inputs
+- Lifting State Up ile component'ler arası veri aktarımı
+- HTML ve JavaScript form validation
+- Dinamik malzeme seçimi
+- Pizza boyutu ve hamur kalınlığı seçimi
+- Sipariş adedi ve anlık fiyat hesaplaması
+- Axios POST request ile sipariş oluşturma
+- API response bilgilerinin başarı sayfasında gösterilmesi
+- Loading state ve API error handling
+- Tekrarlanan sipariş gönderimlerinin önlenmesi
+- Accessibility iyileştirmeleri
+
+## 📋 Form Validation Kuralları
+
+- Müşteri adı en az 3 karakter olmalıdır.
+- Pizza boyutu seçilmelidir.
+- Hamur kalınlığı seçilmelidir.
+- En az 4, en fazla 10 ek malzeme seçilmelidir.
+- Sipariş adedi en az 1 olmalıdır.
+- Sipariş notu isteğe bağlıdır.
+- Geçersiz form gönderilemez.
+
+## ⚙️ Kurulum ve Çalıştırma
+
+Projeyi bilgisayarınıza indirdikten sonra proje klasöründe
+aşağıdaki komutu çalıştırın:
+
+    npm install
+
+Cypress uygulama dosyaları otomatik yüklenmediyse:
+
+    npx cypress install
+
+### API Key Yapılandırması
+
+Reqres üzerinden ücretsiz bir Classic API key oluşturun.
+
+Projenin ana klasöründe bulunan `.env.example` dosyasını
+kopyalayarak `.env.local` isimli bir dosya oluşturun.
+
+API key'inizi aşağıdaki değişkene tanımlayın:
+
+    VITE_REQRES_API_KEY=your_api_key_here
+
+Development server'ı başlatın:
+
+    npm run dev
+
+Uygulama adresi:
+
+    http://localhost:5174
+
+### Production Build
+
+    npm run build
+
+Production build önizlemesi:
+
+    npm run preview
+
+## 🧪 Cypress E2E Testleri
+
+Testleri çalıştırmadan önce development server açık olmalıdır.
+
+Terminal üzerinden testleri çalıştırmak için:
+
+    npm test
+
+Cypress arayüzünü açmak için:
+
+    npm run test:open
+
+### Test Sonuçları
+
+| Test Senaryosu | Sonuç |
+|---|---|
+| İsim input kontrolü | Passed |
+| Birden fazla malzeme seçimi | Passed |
+| Geçerli form gönderimi | Passed |
+| Form validation | Passed |
+| Adet ve fiyat hesaplaması | Passed |
+| Success Page veri kontrolü | Passed |
+| API error handling | Passed |
+
+Toplam test: 7
+Başarılı test: 7
+Başarısız test: 0
+Başarı oranı: %100
+
+API testlerinde cy.intercept() kullanılarak API yanıtları
+simüle edilmiştir. Gerçek API bağlantısı ayrıca manuel
+olarak test edilmiştir.
+
+## 🔍 Code Review
+
+Proje geliştirme sürecinin sonunda Code Review gerçekleştirilmiştir.
+
+Bu süreçte:
+
+- Tekrarlanan kodlar azaltılmıştır.
+- Component yapısı gözden geçirilmiştir.
+- Form validation geliştirilmiştir.
+- Accessibility özellikleri iyileştirilmiştir.
+- API hata yönetimi kontrol edilmiştir.
+- Loading state eklenmiştir.
+- Fiyat hesaplamalarının tutarlılığı sağlanmıştır.
+- Responsive tasarım kontrol edilmiştir.
+- Production build başarıyla tamamlanmıştır.
+- Cypress testlerinin tamamı başarıyla çalıştırılmıştır.
+
+## 🔐 Güvenlik ve Bilinen Sınırlamalar
+
+- API key, .env.local dosyasında tanımlanmaktadır.
+- .env.local dosyası Git tarafından takip edilmemektedir.
+- .env.example dosyası kurulum örneği olarak eklenmiştir.
+- VITE_ değişkenleri frontend üzerinden erişilebilir olduğundan
+  production ortamında gizli anahtar yönetimi için backend
+  tabanlı bir çözüm gereklidir.
+- npm audit sonucunda Vite ve esbuild ile ilişkili iki güvenlik
+  uyarısı bulunmaktadır. Breaking change riski nedeniyle
+  major version yükseltmesi ertelenmiştir.
+
+## 🎓 Eğitim
+
+Workintech Full Stack Developer Program
+
+Bu proje React, component architecture, state management,
+routing, form validation, API integration ve E2E testing
+konularını uygulamalı olarak pekiştirmek amacıyla geliştirilmiştir.
+
+---
+
+# Orijinal Workintech Proje Gereksinimleri
+
+
+
 # Sprint Challenge: _Teknolojik Yemekler - SPA_
 
 ## Proje Açıklaması

@@ -128,3 +128,12 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Environment variables
+.env.*
+!.env.example
+
+# Cypress generated files
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
