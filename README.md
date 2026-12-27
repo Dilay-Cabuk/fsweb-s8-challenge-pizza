@@ -1,11 +1,21 @@
-# 🍕 Teknolojik Yemekler - Pizza Sipariş Uygulaması
+# Teknolojik Yemekler · Pizza Ordering App
 
-Workintech Full Stack Developer eğitimi kapsamında geliştirilen,
-React tabanlı, responsive bir pizza sipariş uygulamasıdır.
+[Order form](src/pages/Order.jsx) · [Cypress tests](cypress/e2e/pizza-order.cy.js) · [HTML & CSS landing page](https://github.com/Dilay-Cabuk/fsweb-s4-bonus-challenge-html-pizza)
 
-Kullanıcılar ana sayfadan sipariş ekranına geçebilir, pizzalarını
-kişiselleştirebilir, toplam fiyatı anlık olarak görüntüleyebilir
-ve API üzerinden sipariş oluşturabilir.
+I turned my earlier static restaurant page into a React ordering flow for Workintech. Users choose a size, crust, 4–10 toppings and a quantity. The form validates the choices and recalculates the total. Axios sends valid orders to a test API. A successful request opens an order summary, while a failed request displays an error.
+
+**Stack** · React 18, JavaScript, React Router DOM v5, Axios, CSS, Vite, Cypress
+
+## Run locally
+
+1. Install Node.js and npm. From the cloned project directory, run `npm ci`.
+2. For live test requests, copy `.env.example` to `.env.local` and set `VITE_REQRES_API_KEY` to a Reqres test key. Keep the local file out of Git. Values bundled by Vite are visible in the browser.
+3. Run `npm run dev` and open [localhost:5174](http://localhost:5174/). This project requires port 5174 to be available.
+4. With the server running, use `npm test` in a second terminal or `npm run test:open` for the interactive runner. The seven Cypress tests cover validation, pricing, submission, confirmation and error handling. They simulate API responses with `cy.intercept()`.
+
+## Pizza Sipariş Uygulaması
+
+Daha önce HTML ve CSS ile hazırladığım restoran sayfasını React ile bir sipariş uygulamasına dönüştürdüm. Kullanıcı pizza boyutunu, hamuru, malzemeleri ve adedi seçerken toplam fiyat güncellenir. Geçerli siparişler test API’sine gönderilir. Başarılı yanıtta sipariş özeti, hata durumunda ise kullanıcıya bir uyarı gösterilir.
 
 ## 🚀 Kullanılan Teknolojiler
 
@@ -55,7 +65,7 @@ ve API üzerinden sipariş oluşturabilir.
 Projeyi bilgisayarınıza indirdikten sonra proje klasöründe
 aşağıdaki komutu çalıştırın:
 
-    npm install
+    npm ci
 
 Cypress uygulama dosyaları otomatik yüklenmediyse:
 
@@ -63,7 +73,7 @@ Cypress uygulama dosyaları otomatik yüklenmediyse:
 
 ### API Key Yapılandırması
 
-Reqres üzerinden ücretsiz bir Classic API key oluşturun.
+Gerçek test istekleri için Reqres üzerinden bir test anahtarı edinin.
 
 Projenin ana klasöründe bulunan `.env.example` dosyasını
 kopyalayarak `.env.local` isimli bir dosya oluşturun.
@@ -100,7 +110,7 @@ Cypress arayüzünü açmak için:
 
     npm run test:open
 
-### Test Sonuçları
+### Teslim sırasındaki test sonuçları
 
 | Test Senaryosu | Sonuç |
 |---|---|
@@ -146,7 +156,7 @@ Bu süreçte:
 - VITE_ değişkenleri frontend üzerinden erişilebilir olduğundan
   production ortamında gizli anahtar yönetimi için backend
   tabanlı bir çözüm gereklidir.
-- npm audit sonucunda Vite ve esbuild ile ilişkili iki güvenlik
+- Proje teslimi sırasında yapılan npm audit sonucunda Vite ve esbuild ile ilişkili iki güvenlik
   uyarısı bulunmaktadır. Breaking change riski nedeniyle
   major version yükseltmesi ertelenmiştir.
 
@@ -159,6 +169,9 @@ routing, form validation, API integration ve E2E testing
 konularını uygulamalı olarak pekiştirmek amacıyla geliştirilmiştir.
 
 ---
+
+<details>
+<summary>Orijinal Workintech proje gereksinimleri ve değerlendirme ölçütleri</summary>
 
 # Orijinal Workintech Proje Gereksinimleri
 
@@ -562,3 +575,5 @@ IT1'i bitirdikten sonra çalışmanı daha da ileri götürebilirsin. Buradaki h
 
 - **3 Gereksinimleri Aşıyor:**
   - Doğru yanıta ek, en az bir başka çözüm ile de daha geniş perspektiftan yanıtlayabilme, ikisi arasındaki benzerlik ve uygulama farklarını karşılaştırabilmek.
+
+</details>
